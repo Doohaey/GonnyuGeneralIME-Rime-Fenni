@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_fenni_full_gan_nowenbai
   name: fenni
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_fenni
   prism: gannyu_fenni_full_gan_nowenbai
@@ -79,8 +79,11 @@ speller:
     - derive/^Ggau$/Fgao/
     - derive/^Ggie$/Fgier/
     - derive/^Ggie$/Fgiir/
+    - derive/^Ggien$/Fgen/
+    - derive/^Ggien$/Fgern/
     - derive/^Ggien$/Fgiern/
     - derive/^Ggien$/Fgiirn/
+    - derive/^Ggien$/Fgirn/
     - fuzz/^Ggieu$/Fgeru/
     - fuzz/^Ggieu$/Fgeu/
     - derive/^Ggieu$/Fgieru/
@@ -142,8 +145,11 @@ speller:
     - derive/^Gkau$/Fkao/
     - derive/^Gkie$/Fkier/
     - derive/^Gkie$/Fkiir/
+    - derive/^Gkien$/Fken/
+    - derive/^Gkien$/Fkern/
     - derive/^Gkien$/Fkiern/
     - derive/^Gkien$/Fkiirn/
+    - derive/^Gkien$/Fkirn/
     - fuzz/^Gkieu$/Fkeru/
     - fuzz/^Gkieu$/Fkeu/
     - derive/^Gkieu$/Fkieru/
@@ -232,8 +238,11 @@ speller:
     - derive/^Gngeu$/Fngeru/
     - derive/^Gngeu$/Fngiru/
     - derive/^Gngeu$/Fngou/
+    - derive/^Gngien$/Fngen/
+    - derive/^Gngien$/Fngern/
     - derive/^Gngien$/Fngiern/
     - derive/^Gngien$/Fngiirn/
+    - derive/^Gngien$/Fngirn/
     - fuzz/^Gngieu$/Fngeru/
     - fuzz/^Gngieu$/Fngeu/
     - derive/^Gngieu$/Fngieru/
