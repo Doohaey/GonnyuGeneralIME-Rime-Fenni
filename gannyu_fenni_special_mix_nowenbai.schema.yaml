@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_fenni_special_mix_nowenbai
   name: fenni
-  version: "1.4.3"
+  version: "1.4.5"
 translator:
   dictionary: gannyu_fenni
   prism: gannyu_fenni_special_mix_nowenbai
